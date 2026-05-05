@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BioInfoHub - Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>BioInfoHub Tools</h1>
+  <p>Explore Bioinformatics Tools</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="notes.html">Notes</a>
+  <a href="tools.html">Tools</a>
+  <a href="databases.html">Databases</a>
+  <a href="careers.html">Careers</a>
+  <a href="jobs.html">Jobs</a>
+  <a href="roadmap.html">Roadmap</a>
+
+  <button onclick="toggleDarkMode()">Dark Mode</button>
+</nav>
+
+<div class="container">
+  <h2>Search Tools</h2>
+  <input type="text" id="searchTool" placeholder="Search by tool name or category..." onkeyup="searchTools()">
+
+  <div id="tools"></div>
+</div>
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script src="script.js"></script>
+<script>
+  loadTools();
+</script>
+
+</body>
+</html>

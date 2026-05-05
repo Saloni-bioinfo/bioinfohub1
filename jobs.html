@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BioInfoHub - Jobs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>BioInfoHub Jobs</h1>
+  <p>Internships and Jobs Updates</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="notes.html">Notes</a>
+  <a href="tools.html">Tools</a>
+  <a href="databases.html">Databases</a>
+  <a href="careers.html">Careers</a>
+  <a href="jobs.html">Jobs</a>
+  <a href="roadmap.html">Roadmap</a>
+
+  <button onclick="toggleDarkMode()">Dark Mode</button>
+</nav>
+
+<div class="container">
+  <h2>Search Jobs</h2>
+  <input type="text" id="searchJob" placeholder="Search by title, company or location..." onkeyup="searchJobs()">
+
+  <div id="jobs"></div>
+</div>
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script src="script.js"></script>
+<script>
+  loadJobs();
+</script>
+
+</body>
+</html>
